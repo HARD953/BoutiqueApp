@@ -1,0 +1,84 @@
+{
+  "expo": {
+    "name": "LanfiaLink Commerce",
+    "slug": "lanfialink-boutique",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lanfialink.boutique",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocationWhenInUseUsageDescription": "LanfiaLink Commerce enregistre la position de chaque vente pour la tracer.",
+        "NSCameraUsageDescription": "LanfiaLink Commerce utilise l’appareil photo pour les photos de clients.",
+        "NSPhotoLibraryUsageDescription": "LanfiaLink Commerce accède à vos photos pour joindre une photo de client.",
+        "CFBundleDevelopmentRegion": "fr"
+      },
+      "requireFullScreen": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png",
+        "backgroundColor": "#0B5FB8"
+      },
+      "package": "com.lanfialink.boutique",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0B5FB8",
+          "imageWidth": 280
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0B5FB8"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "LanfiaLink Commerce accède à vos photos pour joindre une photo de client.",
+          "cameraPermission": "LanfiaLink Commerce utilise l’appareil photo pour les photos de clients et de livraisons.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "LanfiaLink Commerce enregistre la position de chaque vente et de chaque livraison pour la tracer."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "17cf6f8c-648f-42bb-83fc-be08c4dc27c5"
+      }
+    },
+    "owner": "samajeste01",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/17cf6f8c-648f-42bb-83fc-be08c4dc27c5",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}
